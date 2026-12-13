@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.out
+*.dSYM/
+.DS_Store
+
+# Local workspace & editor config (kept locally, excluded from remote repo)
+.vscode/
+AGENTS.md
+.gitkeep
+graph
